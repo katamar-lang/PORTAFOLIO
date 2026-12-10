@@ -34,9 +34,6 @@
       "Soy Karen, una profesional multilingüe de Colombia. Conecto a las personas con la tecnología: resuelvo problemas de los usuarios y construyo las páginas web y las herramientas que usan.",
       "Sou a Karen, uma profissional multilíngue da Colômbia. Conecto pessoas e tecnologia: resolvo problemas dos usuários e construo as páginas web e as ferramentas que eles usam."],
     "What I do": ["Qué hago", "O que eu faço"],
-    "Technical support and customer success for international clients: troubleshooting, guiding users through digital processes and turning their feedback into clear fixes.": [
-      "Soporte técnico y éxito del cliente para clientes internacionales: resuelvo problemas, guío a los usuarios en procesos digitales y convierto sus comentarios en soluciones claras.",
-      "Suporte técnico e sucesso do cliente para clientes internacionais: resolvo problemas, oriento os usuários em processos digitais e transformo o feedback deles em soluções claras."],
     "Front-end development: responsive, accessible pages in HTML, CSS and JavaScript, and lately full products with AI and online payments.": [
       "Desarrollo front-end: páginas adaptables y accesibles en HTML, CSS y JavaScript, y últimamente productos completos con IA y pagos en línea.",
       "Desenvolvimento front-end: páginas responsivas e acessíveis em HTML, CSS e JavaScript, e ultimamente produtos completos com IA e pagamentos online."],
@@ -51,72 +48,56 @@
     "Based in": ["Vivo en", "Moro em"],
     "Florianópolis, Brazil · remote worldwide": ["Florianópolis, Brasil · remoto para todo el mundo", "Florianópolis, Brasil · remoto para o mundo todo"],
     "Web3 · Solana · AI products": ["Web3 · Solana · Productos con IA", "Web3 · Solana · Produtos com IA"],
-    "Since 2019 · customer support, sales and web": ["Desde 2019 · atención al cliente, ventas y web", "Desde 2019 · atendimento ao cliente, vendas e web"],
     "Advanced (C1)": ["Avanzado (C1)", "Avançado (C1)"],
-    "Customer support, sales and web work since 2019, for teams in Colombia, Malta and remote.": [
-      "Atención al cliente, ventas y desarrollo web desde 2019, para equipos en Colombia, Malta y en remoto.",
-      "Atendimento ao cliente, vendas e desenvolvimento web desde 2019, para equipes na Colômbia, em Malta e remotas."],
-    "2022 – Present · Remote": ["2022 – Actualidad · Remoto", "2022 – Atual · Remoto"],
-    "Freelance Web Developer &amp; Digital Solutions": ["Desarrolladora web freelance y soluciones digitales", "Desenvolvedora web freelancer e soluções digitais"],
-    "Independent": ["Independiente", "Autônoma"],
-    "Build and maintain websites, landing pages and digital experiences using HTML and CSS.": [
-      "Construyo y mantengo sitios web, páginas de aterrizaje y experiencias digitales con HTML y CSS.",
-      "Construo e mantenho sites, landing pages e experiências digitais com HTML e CSS."],
-    "Support businesses with CRM integrations and digital workflow improvements.": [
-      "Apoyo a negocios con integraciones de CRM y mejoras en sus flujos de trabajo digitales.",
-      "Apoio empresas com integrações de CRM e melhorias nos fluxos de trabalho digitais."],
-    "Use AI-assisted development tools for research, prototyping and implementation.": [
-      "Uso herramientas de desarrollo asistidas por IA para investigar, hacer prototipos e implementar.",
-      "Uso ferramentas de desenvolvimento assistidas por IA para pesquisa, prototipagem e implementação."],
-    "Collaborate with clients to understand requirements and deliver practical digital solutions.": [
-      "Trabajo con los clientes para entender lo que necesitan y entregar soluciones digitales prácticas.",
-      "Trabalho com os clientes para entender o que precisam e entregar soluções digitais práticas."],
-    "Jan 2025 – Mar 2025": ["Ene 2025 – Mar 2025", "Jan 2025 – Mar 2025"],
-    "Customer Support Representative, Samsung campaign": ["Agente de atención al cliente, campaña Samsung", "Atendente de suporte ao cliente, campanha Samsung"],
-    "Managed approximately 90 customer cases per day through chat-based CRM systems.": [
-      "Gestioné unos 90 casos de clientes al día mediante sistemas CRM por chat.",
-      "Gerenciei cerca de 90 casos de clientes por dia em sistemas de CRM por chat."],
-    "Assisted customers with inquiries, troubleshooting and service-related requests.": [
-      "Ayudé a los clientes con consultas, resolución de problemas y solicitudes de servicio.",
-      "Ajudei clientes com dúvidas, resolução de problemas e solicitações de serviço."],
-    "Maintained clear communication and followed established support procedures.": [
-      "Mantuve una comunicación clara y seguí los procedimientos de soporte establecidos.",
-      "Mantive uma comunicação clara e segui os procedimentos de suporte estabelecidos."],
-    "Bartender &amp; Barista": ["Bartender y barista", "Bartender e barista"],
-    "Hospitality industry": ["Sector de hostelería", "Setor de hospitalidade"],
-    "Delivered customer service in fast-paced, international environments.": [
-      "Atendí a clientes en ambientes internacionales y de ritmo rápido.",
-      "Atendi clientes em ambientes internacionais e de ritmo acelerado."],
-    "Managed customer requests, transactions and service operations while handling multiple priorities.": [
-      "Gestioné pedidos, cobros y operaciones de servicio mientras atendía varias prioridades a la vez.",
-      "Gerenciei pedidos, pagamentos e operações de serviço lidando com várias prioridades ao mesmo tempo."],
-    "Communicated with customers from different cultural and language backgrounds.": [
-      "Me comuniqué con clientes de distintas culturas e idiomas.",
-      "Comuniquei-me com clientes de diferentes culturas e idiomas."],
-    "Sales Representative": ["Representante de ventas", "Representante de vendas"],
-    "Managed a prospect database of approximately 370 potential customers per month.": [
-      "Gestioné una base de datos de unos 370 clientes potenciales al mes.",
-      "Gerenciei uma base de cerca de 370 clientes em potencial por mês."],
-    "Presented accounting software and legal products to prospective clients.": [
-      "Presenté software contable y productos jurídicos a clientes potenciales.",
-      "Apresentei software contábil e produtos jurídicos a clientes em potencial."],
-    "Followed up with leads and supported the sales process toward monthly targets.": [
-      "Hice seguimiento a los interesados y apoyé el proceso de venta para cumplir las metas mensuales.",
-      "Fiz o acompanhamento de leads e apoiei o processo de vendas para cumprir as metas mensais."],
-    "Customer Service Representative": ["Agente de servicio al cliente", "Atendente de serviço ao cliente"],
-    "Handled approximately 250 customer requests per day.": ["Atendí unas 250 solicitudes de clientes al día.", "Atendi cerca de 250 solicitações de clientes por dia."],
-    "Assisted customers with service inquiries, account issues and problem resolution.": [
-      "Ayudé a los clientes con consultas del servicio, problemas de cuenta y resolución de incidencias.",
-      "Ajudei clientes com dúvidas sobre o serviço, problemas de conta e resolução de incidentes."],
-    "Achieved an approximately 70% first-contact resolution rate.": [
-      "Logré resolver cerca del 70% de los casos en el primer contacto.",
-      "Alcancei cerca de 70% de resolução no primeiro contato."],
+    "Customer support and operations since 2018, in fintech, healthcare, logistics and hospitality, for teams in Colombia, Malta and Mexico.": [
+      "Atención al cliente y operaciones desde 2018, en fintech, salud, logística y hotelería, para equipos en Colombia, Malta y México.",
+      "Atendimento ao cliente e operações desde 2018, em fintech, saúde, logística e hotelaria, para equipes na Colômbia, em Malta e no México."],
+    "May 2025 – Jan 2026 · Bogotá, Colombia": ["May 2025 – Ene 2026 · Bogotá, Colombia", "Mai 2025 – Jan 2026 · Bogotá, Colômbia"],
+    "Operations Support Specialist": ["Especialista de soporte en operaciones", "Especialista de suporte em operações"],
+    "Managed 70+ daily account updates to QA standards, including payment and refund operations, with careful and precise data entry.": [
+      "Gestioné más de 70 actualizaciones de cuentas al día con estándares de calidad, incluidas operaciones de pagos y reembolsos, con un registro de datos cuidadoso y preciso.",
+      "Gerenciei mais de 70 atualizações de contas por dia dentro dos padrões de qualidade, incluindo operações de pagamentos e reembolsos, com registro de dados cuidadoso e preciso."],
+    "Supported client onboarding across calls, chat and tickets through CRMs, keeping AHT performance above 96% of the goal.": [
+      "Apoyé la incorporación de clientes por llamadas, chat y tickets en CRMs, manteniendo el AHT por encima del 96% de la meta.",
+      "Apoiei o onboarding de clientes por ligações, chat e tickets em CRMs, mantendo o AHT acima de 96% da meta."],
+    "Feb 2024 – Nov 2024 · Bogotá, Colombia": ["Feb 2024 – Nov 2024 · Bogotá, Colombia", "Fev 2024 – Nov 2024 · Bogotá, Colômbia"],
+    "Care Team Member, Healthcare Specialist": ["Miembro del equipo de atención, especialista en salud", "Membro da equipe de cuidado, especialista em saúde"],
+    "Managed appointments between patients, doctors and psychologists, reaching a 93% patient attendance rate through follow-up calls and crisis intervention.": [
+      "Gestioné citas entre pacientes, médicos y psicólogos, y logré un 93% de asistencia con llamadas de seguimiento e intervención en crisis.",
+      "Gerenciei consultas entre pacientes, médicos e psicólogos, alcançando 93% de comparecimento com ligações de acompanhamento e intervenção em crises."],
+    "Promoted to the billing department: analyzed bills, managed company accounts in the CRM with HIPAA compliance, and handled approvals, denials and eligibility checks of CPT codes.": [
+      "Me ascendieron al área de facturación: analicé facturas, gestioné cuentas de la empresa en el CRM cumpliendo HIPAA, y manejé aprobaciones, rechazos y verificación de elegibilidad de códigos CPT.",
+      "Fui promovida ao setor de faturamento: analisei faturas, gerenciei contas da empresa no CRM em conformidade com a HIPAA, e cuidei de aprovações, negativas e verificação de elegibilidade de códigos CPT."],
+    "Aug 2022 – Oct 2023 · Sliema, Malta": ["Ago 2022 – Oct 2023 · Sliema, Malta", "Ago 2022 – Out 2023 · Sliema, Malta"],
+    "Marketing &amp; Logistics Operations Assistant": ["Asistente de operaciones de marketing y logística", "Assistente de operações de marketing e logística"],
+    "Provided customer service and daily operations support to the Marketing department, handling 80+ interactions a day and standardizing processes and workflows.": [
+      "Di atención al cliente y apoyo operativo diario al área de Marketing, con más de 80 interacciones al día, y estandaricé procesos y flujos de trabajo.",
+      "Prestei atendimento ao cliente e apoio operacional diário ao setor de Marketing, com mais de 80 interações por dia, e padronizei processos e fluxos de trabalho."],
+    "Worked across teams on logistics and order accuracy, guiding customers with order tracking and proactive task management.": [
+      "Trabajé con varios equipos en logística y precisión de pedidos, guiando a los clientes en el seguimiento de sus envíos con una gestión proactiva de tareas.",
+      "Trabalhei com várias equipes em logística e precisão dos pedidos, orientando os clientes no rastreamento com gestão proativa de tarefas."],
+    "Jan 2021 – Dec 2021 · Bogotá, Colombia": ["Ene 2021 – Dic 2021 · Bogotá, Colombia", "Jan 2021 – Dez 2021 · Bogotá, Colômbia"],
+    "Customer Service Representative &amp; Logistics Operations": ["Agente de servicio al cliente y operaciones logísticas", "Atendente de serviço ao cliente e operações logísticas"],
+    "Handled a high volume of inbound and outbound calls for a large delivery company: orders, refunds, payments, delivery estimates and package tracking, with CSAT above 95%.": [
+      "Atendí un alto volumen de llamadas entrantes y salientes para una gran empresa de domicilios: pedidos, reembolsos, pagos, tiempos de entrega y rastreo de paquetes, con un CSAT superior al 95%.",
+      "Atendi um alto volume de ligações receptivas e ativas para uma grande empresa de entregas: pedidos, reembolsos, pagamentos, prazos de entrega e rastreamento de pacotes, com CSAT acima de 95%."],
+    "Dec 2018 – Dec 2020 · Cabo San Lucas, Mexico": ["Dic 2018 – Dic 2020 · Cabo San Lucas, México", "Dez 2018 – Dez 2020 · Cabo San Lucas, México"],
+    "Developer Representative": ["Representante de desarrollo (ventas)", "Representante de desenvolvimento (vendas)"],
+    "Timeshare sales and customer care: built strong client relationships, increased visits inside the hotel and raised sales from two to five a day, caring for members until each deal closed.": [
+      "Ventas de tiempo compartido y atención al cliente: construí relaciones sólidas con los clientes, aumenté las visitas dentro del hotel y subí las ventas de dos a cinco al día, acompañando a los socios hasta cerrar cada negocio.",
+      "Vendas de timeshare e atendimento ao cliente: construí relações sólidas com os clientes, aumentei as visitas dentro do hotel e elevei as vendas de duas para cinco por dia, acompanhando os sócios até fechar cada negócio."],
+    "Technologist in Industrial Processes · Universidad ECCI, Bogotá (2021 – 2023)": ["Tecnología en Procesos Industriales · Universidad ECCI, Bogotá (2021 – 2023)", "Tecnólogo em Processos Industriais · Universidad ECCI, Bogotá (2021 – 2023)"],
+    "Professional Public Speaking and Advanced English · MISCO, Sliema, Malta (2024)": ["Oratoria profesional e inglés avanzado · MISCO, Sliema, Malta (2024)", "Oratória profissional e inglês avançado · MISCO, Sliema, Malta (2024)"],
+    "High School Diploma and Computing Diploma · CENCABO, Bogotá (2015)": ["Bachiller y técnico en sistemas · CENCABO, Bogotá (2015)", "Ensino médio e diploma técnico em informática · CENCABO, Bogotá (2015)"],
+    "Since 2018 · customer support and operations in fintech, healthcare and logistics": ["Desde 2018 · atención al cliente y operaciones en fintech, salud y logística", "Desde 2018 · atendimento ao cliente e operações em fintech, saúde e logística"],
+    "Customer support and operations for global companies: payments and refunds, onboarding, logistics tracking and account management in CRM platforms, with a sharp eye for detail.": [
+      "Atención al cliente y operaciones para empresas globales: pagos y reembolsos, incorporación de clientes, seguimiento logístico y gestión de cuentas en plataformas CRM, con mucha atención al detalle.",
+      "Atendimento ao cliente e operações para empresas globais: pagamentos e reembolsos, onboarding, rastreamento logístico e gestão de contas em plataformas de CRM, com muita atenção aos detalhes."],
+    "Calls, chat, email &amp; tickets": ["Llamadas, chat, correo y tickets", "Ligações, chat, e-mail e tickets"],
     "Education": ["Educación", "Formação"],
-    "Technologist Degree in Industrial Processes<br>Universidad ECCI, Colombia": ["Tecnología en Procesos Industriales<br>Universidad ECCI, Colombia", "Tecnólogo em Processos Industriais<br>Universidad ECCI, Colômbia"],
     "Certifications": ["Certificaciones", "Certificações"],
     "AWS Entrena Latinas · AI &amp; Cloud Computing (2026)": ["AWS Entrena Latinas · IA y computación en la nube (2026)", "AWS Entrena Latinas · IA e computação em nuvem (2026)"],
     "Generative AI &amp; Natural Language Processing (2024)": ["IA generativa y procesamiento de lenguaje natural (2024)", "IA generativa e processamento de linguagem natural (2024)"],
-    "2023 – Dec 2024 · Malta": ["2023 – Dic 2024 · Malta", "2023 – Dez 2024 · Malta"],
     "Two products built in November 2026, each from idea to live demo in days.": [
       "Dos productos construidos en noviembre de 2026, cada uno de la idea a la demo en vivo en pocos días.",
       "Dois produtos construídos em novembro de 2026, cada um da ideia à demo ao vivo em poucos dias."],
@@ -188,8 +169,6 @@
     "Solana · x402 payments": ["Solana · pagos con x402", "Solana · pagamentos com x402"],
     "Playwright testing": ["Pruebas con Playwright", "Testes com Playwright"],
     "Support": ["Soporte", "Suporte"],
-    "Live chat &amp; email": ["Chat en vivo y correo", "Chat ao vivo e e-mail"],
-    "CRM platforms": ["Plataformas CRM", "Plataformas de CRM"],
     "Troubleshooting": ["Resolución de problemas", "Resolução de problemas"],
     "Conflict resolution": ["Resolución de conflictos", "Resolução de conflitos"],
     "Bilingual communication": ["Comunicación bilingüe", "Comunicação bilíngue"],
